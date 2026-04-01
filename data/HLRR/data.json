@@ -1,0 +1,13 @@
+{
+  "name": "Hashed Lierre",
+  "symbol": "HLRR",
+  "decimals": 8,
+  "description": "Hashed Lierre Token (HLRR) is a utility and access token that powers the NYK Labs platform.",
+  "website": "https://www.nyklabs.com/hashed-lierre",
+  "twitter": "@NykLabs",
+  "tokens": {
+    "base": {
+      "address": "0x5E1583d48bcFd60de77138ea195f3EFbe128405d"
+    }
+  }
+}
